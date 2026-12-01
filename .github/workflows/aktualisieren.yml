@@ -1,0 +1,35 @@
+name: Kalender aktualisieren
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # alle 20 Minuten (GitHub startet oft ein paar Minuten später)
+  workflow_dispatch:          # manuell über "Run workflow"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kalender
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ICS erzeugen
+        run: python3 darts_ics.py --aus docs/darts-wm.ics
+      - name: Änderungen committen
+        run: |
+          if git diff --quiet; then
+            echo "Keine Änderung."
+            exit 0
+          fi
+          git config user.name "kalender-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/darts-wm.ics
+          git commit -m "Kalender aktualisiert"
+          git push
