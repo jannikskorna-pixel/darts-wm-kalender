@@ -7,4 +7,52 @@ X-WR-CALNAME:Darts-WM 2027 – Deutsche Spieler
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:darts-wm-2027-match-002@darts-wm-ics
+DTSTAMP:20261202T130943Z
+LAST-MODIFIED:20261202T130943Z
+DTSTART:20261211T195000Z
+DTEND:20261211T204000Z
+SUMMARY:🎯 Max Hopp – Greg Ritchie (1. Runde)
+DESCRIPTION:1. Runde\, Match 2 der WM\nSession-Beginn: 20:00 Uhr (MEZ)\, Ma
+ tch 2 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wm-2027-match-012@darts-wm-ics
+DTSTAMP:20261202T130943Z
+LAST-MODIFIED:20261202T130943Z
+DTSTART:20261212T213000Z
+DTEND:20261212T222000Z
+SUMMARY:🎯 Gabriel Clemens – Mal Cuming (1. Runde)
+DESCRIPTION:1. Runde\, Match 12 der WM\nSession-Beginn: 20:00 Uhr (MEZ)\, M
+ atch 4 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wm-2027-match-018@darts-wm-ics
+DTSTAMP:20261202T130943Z
+LAST-MODIFIED:20261202T130943Z
+DTSTART:20261213T195000Z
+DTEND:20261213T204000Z
+SUMMARY:🎯 Lukas Wenig – Vicky Pruim (1. Runde)
+DESCRIPTION:1. Runde\, Match 18 der WM\nSession-Beginn: 20:00 Uhr (MEZ)\, M
+ atch 2 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wm-2027-match-040@darts-wm-ics
+DTSTAMP:20261202T130943Z
+LAST-MODIFIED:20261202T130943Z
+DTSTART:20261216T213000Z
+DTEND:20261216T222000Z
+SUMMARY:🎯 Niko Springer – Tom Bissell (1. Runde)
+DESCRIPTION:1. Runde\, Match 40 der WM\nSession-Beginn: 20:00 Uhr (MEZ)\, M
+ atch 4 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
 END:VCALENDAR
