@@ -9,8 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:darts-wm-2027-match-002@darts-wm-ics
-DTSTAMP:20261202T130943Z
-LAST-MODIFIED:20261202T130943Z
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
 DTSTART:20261211T195000Z
 DTEND:20261211T204000Z
 SUMMARY:🎯 Max Hopp – Greg Ritchie (1. Runde)
@@ -21,8 +21,8 @@ LOCATION:Alexandra Palace\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wm-2027-match-012@darts-wm-ics
-DTSTAMP:20261202T130943Z
-LAST-MODIFIED:20261202T130943Z
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
 DTSTART:20261212T213000Z
 DTEND:20261212T222000Z
 SUMMARY:🎯 Gabriel Clemens – Mal Cuming (1. Runde)
@@ -33,8 +33,8 @@ LOCATION:Alexandra Palace\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wm-2027-match-018@darts-wm-ics
-DTSTAMP:20261202T130943Z
-LAST-MODIFIED:20261202T130943Z
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
 DTSTART:20261213T195000Z
 DTEND:20261213T204000Z
 SUMMARY:🎯 Lukas Wenig – Vicky Pruim (1. Runde)
@@ -45,13 +45,61 @@ LOCATION:Alexandra Palace\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:darts-wm-2027-match-040@darts-wm-ics
-DTSTAMP:20261202T130943Z
-LAST-MODIFIED:20261202T130943Z
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
 DTSTART:20261216T213000Z
 DTEND:20261216T222000Z
 SUMMARY:🎯 Niko Springer – Tom Bissell (1. Runde)
 DESCRIPTION:1. Runde\, Match 40 der WM\nSession-Beginn: 20:00 Uhr (MEZ)\, M
  atch 4 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wm-2027-match-045@darts-wm-ics
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
+DTSTART:20261217T190000Z
+DTEND:20261217T195000Z
+SUMMARY:🎯 Bradley Brooks – Paul Krohne (1. Runde)
+DESCRIPTION:1. Runde\, Match 45 der WM\nSession-Beginn: 20:00 Uhr (MEZ)\, M
+ atch 1 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wm-2027-match-050@darts-wm-ics
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
+DTSTART:20261218T132000Z
+DTEND:20261218T141000Z
+SUMMARY:🎯 Ryan Joyce – Leon Weber (1. Runde)
+DESCRIPTION:1. Runde\, Match 50 der WM\nSession-Beginn: 13:30 Uhr (MEZ)\, M
+ atch 2 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wm-2027-match-052@darts-wm-ics
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
+DTSTART:20261218T150000Z
+DTEND:20261218T155000Z
+SUMMARY:🎯 Martin Schindler – Mario Vandenbogaerde (1. Runde)
+DESCRIPTION:1. Runde\, Match 52 der WM\nSession-Beginn: 13:30 Uhr (MEZ)\, M
+ atch 4 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
+ änge der vorherigen Spiele früher oder später.
+LOCATION:Alexandra Palace\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:darts-wm-2027-match-062@darts-wm-ics
+DTSTAMP:20261203T155616Z
+LAST-MODIFIED:20261203T155616Z
+DTSTART:20261219T195000Z
+DTEND:20261219T204000Z
+SUMMARY:🎯 Ricardo Pietreczko – Daniel Klose (1. Runde)
+DESCRIPTION:1. Runde\, Match 62 der WM\nSession-Beginn: 20:00 Uhr (MEZ)\, M
+ atch 2 von 4 der Session\nUhrzeit des Matches ist geschätzt – je nach L
  änge der vorherigen Spiele früher oder später.
 LOCATION:Alexandra Palace\, London
 END:VEVENT
